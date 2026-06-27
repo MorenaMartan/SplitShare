@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="hr" xmlns:th="http://www.thymeleaf.org">
+<body>
+<nav th:fragment="nav" class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+    <div class="container">
+        <a class="navbar-brand" th:href="@{/groups}">SplitShare</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="mainNav" class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" th:href="@{/groups}">Grupe</a></li>
+                <li class="nav-item"><a class="nav-link" th:href="@{/users}">Korisnici</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<footer th:fragment="footer" class="border-top py-3 mt-5 text-center text-muted">
+    <small>SplitShare — aplikacija za upravljanje zajedničkim troškovima</small>
+</footer>
+</body>
+</html>
